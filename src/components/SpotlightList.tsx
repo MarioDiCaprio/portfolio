@@ -11,7 +11,7 @@ interface SpotlightListProps {
 const SpotlightList: React.FC<SpotlightListProps> = (props) => {
     const [hovered, setHovered] = useState<number>(-1);
     return (
-        <ul className={`list-none flex flex-col justify-start items-center ${props.className}`}>
+        <ul className={`list-none flex flex-col justify-start ${props.className ?? ''}`}>
             {props.children.map((child, index) => {
                 const isDimmed = hovered !== -1 && hovered !== index;
                 return (

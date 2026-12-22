@@ -3,10 +3,11 @@
 import React from "react";
 import Link from "next/link";
 import {AnimatePresence, motion} from "framer-motion";
-import {File, Menu, X} from "lucide-react";
+import {Menu, X} from "lucide-react";
 import Linkedin from "@/components/icons/Linkedin";
 import Github from "@/components/icons/Github";
 import {email} from "@/globals";
+import Instagram from "@/components/icons/Instagram";
 
 
 const Navbar: React.FC = () => {
@@ -36,18 +37,18 @@ const Navbar: React.FC = () => {
     ];
 
     const externalLinks: React.JSX.Element[] = [
-        <a key="linkedin" href="https://www.linkedin.com/in/mario-di-caprio-a0897b243/" target="_blank" className="flex gap-2 items-center link">
-            <Linkedin strokeWidth={1.7} aria-hidden/>
-            <span>LinkedIn</span>
-        </a>,
-        <a key="github" href="https://github.com/MarioDiCaprio/" target="_blank" className="flex gap-2 items-center link">
+        <a key="github" href="https://github.com/MarioDiCaprio/" target="_blank" rel="noopener noreferrer" className="flex gap-2 items-center link">
             <Github aria-hidden/>
             <span>GitHub</span>
         </a>,
-        <a key="resume" href="https://.../" target="_blank" className="flex gap-2 items-center link">
-            <File size="1em" aria-hidden/>
-            <span>Resumé</span>
-        </a>
+        <a key="linkedin" href="https://www.linkedin.com/in/mario-di-caprio-a0897b243/" target="_blank" rel="noopener noreferrer" className="flex gap-2 items-center link">
+            <Linkedin strokeWidth={1.7} aria-hidden/>
+            <span>LinkedIn</span>
+        </a>,
+        <a key="instagram" href="https://www.instagram.com/dicapriomario03/" target="_blank" rel="noopener noreferrer" className="flex gap-2 items-center link">
+            <Instagram aria-hidden/>
+            <span>Instagram</span>
+        </a>,
     ];
 
     return (
